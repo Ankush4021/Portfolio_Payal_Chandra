@@ -44,6 +44,15 @@ const IMG = {
   spot: "assets/images/portfolio/34-spotify-redesign.jpg",
   ve1: "assets/images/portfolio/35-vadik-enterprises-a.jpg",
   ve2: "assets/images/portfolio/36-vadik-enterprises-b.jpg",
+  mq2: "assets/images/video-thumbnails/mq2.webp",
+  journalism_interview: "assets/images/video-thumbnails/mq1.webp",
+  colllector_poster: "assets/images/portfolio/123.png",
+  design_world_ad: "assets/images/video-thumbnails/mq4.webp",
+  eagle: "assets/images/video-thumbnails/eagle.webp",
+  daily_routine: "assets/images/video-thumbnails/mq3.webp",
+  ifp: "assets/images/video-thumbnails/ifp.webp",
+  sd1: "assets/images/video-thumbnails/sd1.webp",
+  Event: "assets/images/video-thumbnails/Event.webp",
 };
 
 // ===== CONTACT DETAILS =====
@@ -94,6 +103,14 @@ const P = [
     link: "https://youtu.be/pYgFRVwLojg?si=SPY_RTLYkhiCmH47",
   },
   {
+    t: "IFP — Short Film",
+    type: "Video",
+    y: "Short film · 5:03",
+    im: ["ifp"],
+    d: "Narrative short film entry created for IFP (India Film Project).",
+    link: "https://youtu.be/90W5Ku7INxM",
+  },
+  {
     t: "Corporate film - SJMC NIU",
     type: "Video",
     y: "Video editing · Corporate",
@@ -108,6 +125,14 @@ const P = [
     im: ["ailogo"],
     d: "An animated reveal of the NIU emblem made with AI-assisted tools and finished in post.",
     link: "https://youtu.be/Pnn9bvnXYKw?si=H3ew5o1LTqKat_Xh",
+  },
+  {
+    t: "AI Narrative Short",
+    type: "AI Video",
+    y: "AI short story · 0:34",
+    im: ["sd1"],
+    d: "Vertical AI-generated short story crafted with AI visuals and storytelling.",
+    link: "https://youtube.com/shorts/93cS4O1fn7Q",
   },
   {
     t: "First day at college",
@@ -142,6 +167,14 @@ const P = [
     video: "assets/videos/the-collector-teaser.mp4",
     d: "A teaser for The Collector, a School of Journalism and Mass Communication documentary about a man who keeps a lifetime of vintage radios, clocks and cameras.",
     link: "",
+  },
+  {
+    t: "Library Event Coverage",
+    type: "Video",
+    y: "Event coverage · 3:17",
+    im: ["Event"],
+    d: "Edited coverage of the NIU Library event with news-style graphics and interviews.",
+    link: "https://youtu.be/tNGf5D-XyOw",
   },
   {
     t: "Sira Digital identity",
@@ -200,14 +233,6 @@ const P = [
     link: "",
   },
   {
-    t: "Feminism: Reality or Myth",
-    type: "Posters",
-    y: "Event poster",
-    im: ["fem"],
-    d: "Event poster for a university discussion, with flat illustrations and a soft pink palette.",
-    link: "",
-  },
-  {
     t: "Structured Ideation for Startups",
     type: "Posters",
     y: "Workshop poster",
@@ -229,6 +254,14 @@ const P = [
     y: "Magazine cover · October 2025",
     im: ["mag"],
     d: "A travel magazine cover, with a bold masthead, a sunlit valley photograph and three cover lines.",
+    link: "",
+  },
+  {
+    t: "Feminism: Reality or Myth",
+    type: "Posters",
+    y: "Event poster",
+    im: ["fem"],
+    d: "Event poster for a university discussion, with flat illustrations and a soft pink palette.",
     link: "",
   },
   {
@@ -270,6 +303,64 @@ const P = [
     im: ["jail"],
     d: "A concept illustration about screen addiction: a child sits behind the bars of a phone screen.",
     link: "",
+  },
+  {
+    t: "Minimalist wristwatch vector",
+    type: "Illustration",
+    y: "Vector illustration · 1 piece",
+    im: ["watch"],
+    d: "Flat vector illustration of an analog wristwatch featuring a matte slate-grey strap, stitched detailing, and high-contrast dial markers.",
+    link: "",
+  },
+  {
+    t: "Corporate film — Payal Chandra",
+    type: "Video",
+    y: "Corporate film · NIU",
+    im: ["mq2"],
+    d: "Corporate film edit for Payal Chandra (NIU).",
+    link: "https://youtu.be/92pm6N8FJF4",
+  },
+
+  {
+    t: "The Collector — Film Poster",
+    type: "Graphic Design",
+    y: "Film poster · 1 piece",
+    im: ["colllector_poster"],
+    d: "Vintage double-exposure film poster designed for 'The Collector' (Noida International University).",
+    link: "",
+  },
+  {
+    t: "Journalism: Traditional to Digital",
+    type: "Video",
+    y: "Studio interview · 9:44",
+    im: ["journalism_interview"],
+    d: "Studio interview featuring Rajendra Kumar Rudra (Sr. Associate Professor, ABP News).",
+    link: "https://youtu.be/T6X-AXcvuag",
+  },
+  {
+    t: "Design World — Promo Ad",
+    type: "Motion Graphics",
+    y: "Promotional video · 0:39",
+    im: ["design_world_ad"],
+    d: "Animated promotional ad for Design World created with Payal Chandra.",
+    link: "https://youtu.be/Ec6QxXm20fw",
+  },
+
+  {
+    t: "Eagle and Rat",
+    type: "Animation",
+    y: "2D animated loop · 0:07",
+    im: ["eagle"],
+    d: "Short 2D animated sequence featuring an eagle and a rat.",
+    link: "https://youtu.be/dN_OIB9fr8U",
+  },
+  {
+    t: "Daily Routine",
+    type: "Video",
+    y: "Lifestyle vlog · 4:00",
+    im: ["daily_routine"],
+    d: "Edited day-in-the-life video with clean cuts and pacing.",
+    link: "https://youtu.be/1EZwEVmS_UM",
   },
 ];
 
