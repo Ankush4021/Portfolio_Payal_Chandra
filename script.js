@@ -70,6 +70,7 @@ const SOC = {
 // ===== PROJECT DATA =====
 
 const P = [
+  // ===== VIDEO =====
   {
     t: "News package",
     type: "Video",
@@ -119,20 +120,20 @@ const P = [
     link: "https://youtu.be/LQhPvSFArQs?si=mLnTDt7DkRcL5lGj",
   },
   {
-    t: "AI-assisted logo animation",
+    t: "Corporate film — Payal Chandra",
     type: "Video",
-    y: "Motion · Logo animation",
-    im: ["ailogo"],
-    d: "An animated reveal of the NIU emblem made with AI-assisted tools and finished in post.",
-    link: "https://youtu.be/Pnn9bvnXYKw?si=H3ew5o1LTqKat_Xh",
+    y: "Corporate film · NIU",
+    im: ["mq2"],
+    d: "Corporate film edit for Payal Chandra (NIU).",
+    link: "https://youtu.be/92pm6N8FJF4",
   },
   {
-    t: "AI Narrative Short",
-    type: "AI Video",
-    y: "AI short story · 0:34",
-    im: ["sd1"],
-    d: "Vertical AI-generated short story crafted with AI visuals and storytelling.",
-    link: "https://youtube.com/shorts/93cS4O1fn7Q",
+    t: "Journalism: Traditional to Digital",
+    type: "Video",
+    y: "Studio interview · 9:44",
+    im: ["journalism_interview"],
+    d: "Studio interview featuring Rajendra Kumar Rudra (Sr. Associate Professor, ABP News).",
+    link: "https://youtu.be/T6X-AXcvuag",
   },
   {
     t: "First day at college",
@@ -149,6 +150,14 @@ const P = [
     im: ["farewell"],
     d: "A last-day-of-college vlog with hand-drawn style titles and group moments.",
     link: "",
+  },
+  {
+    t: "Daily Routine",
+    type: "Video",
+    y: "Lifestyle vlog · 4:00",
+    im: ["daily_routine"],
+    d: "Edited day-in-the-life video with clean cuts and pacing.",
+    link: "https://youtu.be/1EZwEVmS_UM",
   },
   {
     t: "Kal Fir Se — reel",
@@ -176,6 +185,45 @@ const P = [
     d: "Edited coverage of the NIU Library event with news-style graphics and interviews.",
     link: "https://youtu.be/tNGf5D-XyOw",
   },
+
+  // ===== AI CONTENT =====
+  {
+    t: "AI-assisted logo animation",
+    type: "AI Content",
+    y: "Motion · Logo animation",
+    im: ["ailogo"],
+    d: "An animated reveal of the NIU emblem made with AI-assisted tools and finished in post.",
+    link: "https://youtu.be/Pnn9bvnXYKw?si=H3ew5o1LTqKat_Xh",
+  },
+  {
+    t: "AI Narrative Short",
+    type: "AI Content",
+    y: "AI short story · 0:34",
+    im: ["sd1"],
+    d: "Vertical AI-generated short story crafted with AI visuals and storytelling.",
+    link: "https://youtube.com/shorts/93cS4O1fn7Q",
+    nat: 1,
+  },
+
+  // ===== MOTION GRAPHICS & ANIMATION =====
+  {
+    t: "Design World — Promo Ad",
+    type: "Motion Graphics",
+    y: "Promotional video · 0:39",
+    im: ["design_world_ad"],
+    d: "Animated promotional ad for Design World created with Payal Chandra.",
+    link: "https://youtu.be/Ec6QxXm20fw",
+  },
+  {
+    t: "Eagle and Rat",
+    type: "Animation",
+    y: "2D animated loop · 0:07",
+    im: ["eagle"],
+    d: "Short 2D animated sequence featuring an eagle and a rat.",
+    link: "https://youtu.be/dN_OIB9fr8U",
+  },
+
+  // ===== BRANDING =====
   {
     t: "Sira Digital identity",
     type: "Branding",
@@ -232,9 +280,11 @@ const P = [
     d: "Breaking news and live HD lower-third graphics for news packages.",
     link: "",
   },
+
+  // ===== GRAPHIC DESIGN (posters, pamphlets, thumbnails) =====
   {
     t: "Structured Ideation for Startups",
-    type: "Posters",
+    type: "Graphic Design",
     y: "Workshop poster",
     im: ["startup"],
     d: "A workshop poster with a clear hierarchy for date, venue and the expert’s profile.",
@@ -242,15 +292,23 @@ const P = [
   },
   {
     t: "Miles From Smile — film posters",
-    type: "Posters",
+    type: "Graphic Design",
     y: "Film poster · 2 versions",
     im: ["mfs1", "mfs2"],
     d: "Two poster designs for the short film Miles From Smile by Team Rocket, where I also worked as one of the video editors.",
     link: "",
   },
   {
+    t: "The Collector — Film Poster",
+    type: "Graphic Design",
+    y: "Film poster · 1 piece",
+    im: ["colllector_poster"],
+    d: "Vintage double-exposure film poster designed for 'The Collector' (Noida International University).",
+    link: "",
+  },
+  {
     t: "PAYALNAMA — magazine cover",
-    type: "Posters",
+    type: "Graphic Design",
     y: "Magazine cover · October 2025",
     im: ["mag"],
     d: "A travel magazine cover, with a bold masthead, a sunlit valley photograph and three cover lines.",
@@ -258,7 +316,7 @@ const P = [
   },
   {
     t: "Feminism: Reality or Myth",
-    type: "Posters",
+    type: "Graphic Design",
     y: "Event poster",
     im: ["fem"],
     d: "Event poster for a university discussion, with flat illustrations and a soft pink palette.",
@@ -266,7 +324,7 @@ const P = [
   },
   {
     t: "The Design World — posters",
-    type: "Posters",
+    type: "Graphic Design",
     y: "Campaign · 4 posters",
     im: ["dw1", "dw2", "dw3", "dw4"],
     d: "Four poster directions for a design training centre, from playful to bold.",
@@ -274,7 +332,7 @@ const P = [
   },
   {
     t: "The Design World — pamphlets",
-    type: "Posters",
+    type: "Graphic Design",
     y: "Print · 2 pieces",
     im: ["pam2", "pam1"],
     d: "Print pamphlets with course lists and contact details, designed to be read at a glance.",
@@ -282,18 +340,52 @@ const P = [
   },
   {
     t: "YouTube thumbnails",
-    type: "Thumbnails",
+    type: "Graphic Design",
     y: "Thumbnail design · 3 pieces",
     im: ["t1", "t2", "t3"],
     d: "Thumbnail designs and reusable templates built for strong contrast and quick reading.",
     link: "",
   },
+
+  // ===== ILLUSTRATION =====
   {
-    t: "Vector illustrations",
+    t: "Woman in saree",
     type: "Illustration",
-    y: "Illustration · 6 pieces",
-    im: ["i1", "i2", "i3", "scenery", "self", "watch"],
-    d: "Flat vector character illustrations in a bold, simple style.",
+    y: "Vector illustration · 1 piece",
+    im: ["i1"],
+    d: "Flat vector character illustration of a woman in a saree, in a bold, simple style.",
+    link: "",
+  },
+  {
+    t: "Kohli illustration",
+    type: "Illustration",
+    y: "Vector illustration · 1 piece",
+    im: ["i2"],
+    d: "Flat vector character illustration in a bold, simple style.",
+    link: "",
+  },
+  {
+    t: "Mr Bean illustration",
+    type: "Illustration",
+    y: "Vector illustration · 1 piece",
+    im: ["i3"],
+    d: "Flat vector character illustration in a bold, simple style.",
+    link: "",
+  },
+  {
+    t: "Scenery illustration",
+    type: "Illustration",
+    y: "Vector illustration · 1 piece",
+    im: ["scenery"],
+    d: "A flat vector scenery illustration with simple shapes and a clean colour palette.",
+    link: "",
+  },
+  {
+    t: "Self illustration",
+    type: "Illustration",
+    y: "Vector illustration · 1 piece",
+    im: ["self"],
+    d: "A flat vector self-portrait illustration in a bold, simple style.",
     link: "",
   },
   {
@@ -312,57 +404,10 @@ const P = [
     d: "Flat vector illustration of an analog wristwatch featuring a matte slate-grey strap, stitched detailing, and high-contrast dial markers.",
     link: "",
   },
-  {
-    t: "Corporate film — Payal Chandra",
-    type: "Video",
-    y: "Corporate film · NIU",
-    im: ["mq2"],
-    d: "Corporate film edit for Payal Chandra (NIU).",
-    link: "https://youtu.be/92pm6N8FJF4",
-  },
-
-  {
-    t: "The Collector — Film Poster",
-    type: "Graphic Design",
-    y: "Film poster · 1 piece",
-    im: ["colllector_poster"],
-    d: "Vintage double-exposure film poster designed for 'The Collector' (Noida International University).",
-    link: "",
-  },
-  {
-    t: "Journalism: Traditional to Digital",
-    type: "Video",
-    y: "Studio interview · 9:44",
-    im: ["journalism_interview"],
-    d: "Studio interview featuring Rajendra Kumar Rudra (Sr. Associate Professor, ABP News).",
-    link: "https://youtu.be/T6X-AXcvuag",
-  },
-  {
-    t: "Design World — Promo Ad",
-    type: "Motion Graphics",
-    y: "Promotional video · 0:39",
-    im: ["design_world_ad"],
-    d: "Animated promotional ad for Design World created with Payal Chandra.",
-    link: "https://youtu.be/Ec6QxXm20fw",
-  },
-
-  {
-    t: "Eagle and Rat",
-    type: "Animation",
-    y: "2D animated loop · 0:07",
-    im: ["eagle"],
-    d: "Short 2D animated sequence featuring an eagle and a rat.",
-    link: "https://youtu.be/dN_OIB9fr8U",
-  },
-  {
-    t: "Daily Routine",
-    type: "Video",
-    y: "Lifestyle vlog · 4:00",
-    im: ["daily_routine"],
-    d: "Edited day-in-the-life video with clean cuts and pacing.",
-    link: "https://youtu.be/1EZwEVmS_UM",
-  },
 ];
+
+// Video-type cards: "Video" + "AI Content" dono me play icon / "Watch full video" aayega
+const isVid = (p) => p.type === "Video" || p.type === "AI Content";
 
 // ===== SERVICES =====
 
@@ -575,11 +620,11 @@ if (has) {
 // ===== WORK GRID =====
 
 const th = (p) => {
-  const v = p.type === "Video" && !p.nat;
+  const v = isVid(p) && !p.nat;
 
   return `<div class="th ${v ? "v" : ""}">
         <img src="${IMG[p.im[0]]}" alt="${p.t}" loading="lazy">
-        ${p.type === "Video" ? '<span class="play"></span>' : ""}
+        ${isVid(p) ? '<span class="play"></span>' : ""}
         ${p.im.length > 1 ? `<span class="cnt">${p.im.length}</span>` : ""}
     </div>`;
 };
@@ -676,7 +721,7 @@ function openP(i) {
   if (vd0) vd0.pause();
 
   const p = P[i];
-  const isV = p.type === "Video";
+  const isV = isVid(p);
 
   if (!md.classList.contains("o")) {
     last = document.activeElement;
@@ -939,8 +984,6 @@ $("#f").onsubmit = (e) => {
 
   e.target.reset();
 };
-
-// ===== SPLIT HEADINGS =====
 
 // ===== HEADING ANIMATIONS =====
 
