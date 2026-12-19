@@ -53,6 +53,7 @@ const IMG = {
   ifp: "assets/images/video-thumbnails/ifp.webp",
   sd1: "assets/images/video-thumbnails/sd1.webp",
   Event: "assets/images/video-thumbnails/Event.webp",
+  sira_logo: "assets/images/portfolio/HD.png",
 };
 
 // ===== CONTACT DETAILS =====
@@ -224,20 +225,21 @@ const P = [
   },
 
   // ===== BRANDING =====
-  {
-    t: "Sira Digital identity",
-    type: "Branding",
-    y: "Logo design · 2 versions",
-    im: ["sira1", "sira2"],
-    d: "Logo for a digital agency in dark and light versions, joining the S and D into one mark.",
-    link: "",
-  },
+
   {
     t: "Dinesh Caterers logo",
     type: "Branding",
     y: "Logo design",
     im: ["dinesh"],
     d: "A bold wordmark with a chef-hat mark for a catering business.",
+    link: "",
+  },
+  {
+    t: "Sira Digital logo",
+    type: "Branding",
+    y: "Logo design",
+    im: ["sira_logo"],
+    d: "A full logo lockup for a digital agency. A purple S with a play button and cursor sits inside a blue-to-purple ring, above a bold wordmark where the D carries a panther mark.",
     link: "",
   },
   {
@@ -270,6 +272,14 @@ const P = [
     y: "Logo design · 2 pieces",
     im: ["prime", "shield"],
     d: "A channel logo and an emblem-style shield for the journalism school.",
+    link: "",
+  },
+  {
+    t: "Sira Digital identity",
+    type: "Branding",
+    y: "Logo design · 2 versions",
+    im: ["sira1", "sira2"],
+    d: "Logo for a digital agency in dark and light versions, joining the S and D into one mark.",
     link: "",
   },
   {
@@ -408,6 +418,23 @@ const P = [
 
 // Video-type cards: "Video" + "AI Content" dono me play icon / "Watch full video" aayega
 const isVid = (p) => p.type === "Video" || p.type === "AI Content";
+
+// ===== WRITTEN WORK (Google Docs) =====
+
+const WR = [
+  {
+    t: "Impact Of Social Media ",
+    tag: "Article",
+    d: "A look at how social media shapes the way we communicate, consume news and see the world, with both its benefits and its risks.",
+    link: "https://docs.google.com/document/d/12k2coDb6uWGz3BKJJf24Sv6kUj0YZ7Lh_m_SpZRdeEM/edit?usp=sharing",
+  },
+  {
+    t: "Women Empowerment ",
+    tag: "Article",
+    d: "An article on what empowerment really means for women today, from education and independence to equal opportunity.",
+    link: "https://docs.google.com/document/d/1c54BOcBeJHYsoA5SamD232GiH-IKyepEHMfHl5U8t1k/edit?usp=sharing",
+  },
+];
 
 // ===== SERVICES =====
 
@@ -664,6 +691,19 @@ P.forEach((p, i) => {
 
 $("#sv").innerHTML = S.map(
   (s) => `<div class="sr rv"><h3>${s[0]}</h3><p>${s[1]}</p></div>`,
+).join("");
+
+// ===== WRITTEN WORK RENDER =====
+
+$("#wg").innerHTML = WR.map(
+  (w, i) => `
+    <a class="wc rv" href="${w.link}" target="_blank" rel="noopener">
+      <span class="wc-no">${String(i + 1).padStart(2, "0")}</span>
+      <span class="wc-tag">${w.tag}</span>
+      <h4>${w.t}</h4>
+      <p>${w.d}</p>
+      <span class="wc-go">Read on Google Docs <b>↗</b></span>
+    </a>`,
 ).join("");
 
 function filter(c, btn) {
